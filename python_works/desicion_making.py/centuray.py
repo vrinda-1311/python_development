@@ -1,0 +1,12 @@
+# read a year
+#display century year if year ending with two zeros
+#else display non century year
+
+
+year  = int(input("enter a year"))
+
+if year % 100 == 0 :
+    print("century year")
+
+else :
+    print("non century year")

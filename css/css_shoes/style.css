@@ -1,0 +1,10 @@
+.shoe{
+    width: 300px;
+    height: 400px;
+    background-color: tomato;
+    border: 2px solid black;
+}
+.shoe>img{
+    width: 50%;
+    height: 400px;
+}

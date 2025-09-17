@@ -1,0 +1,6 @@
+print("web application development")
+print("data science and analytics")
+print("macine learnig and AI")
+print("desktop aplication")
+print("web scrapping")
+print("IOT")

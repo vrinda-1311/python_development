@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- bs icon -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <!-- bs cdn -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <!-- bd js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <!-- navbar section start -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container">
+      <a class="navbar-brand" href="#">ShopWise</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">About</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              shop
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">All products</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Popular products</a></li>
+              <li><a class="dropdown-item" href="#">New Arrivals</a></li>
+            </ul>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <button class="btn btn-outline-secondary" type="submit">
+            <i class="bi bi-cart3"></i>
+            cart
+            <span class="badge text-bg-dark">0</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <!-- navbar section end -->
+  <!-- banner section start -->
+  <div class="container-fluid bg-dark p-5">
+    <h2 class="text-white fw-bold text-center">Shop In Style</h2>
+    <p class="text-secondary fw-bold text-center"> with this shop in homepage template</p>
+  </div>
+  <!-- banner section end -->
+  <!-- card section start -->
+  <div class="container">
+    <div class=" row mt-5">
+      <div class=" col-lg-3 col-md-4 col-6">
+        <div class="card" style="width: 100%;">
+          <img src="image/image.png" class="card-img-top" alt="...">
+          <div class="card-body text-center">
+            <h5 class="card-title">Fancy Product</h5>
+            <p class="card-text">$40.00-$80.00</p>
+            <a href="#" class="btn btn-secondary">view option</option></a>
+          </div>
+        </div>
+      </div>
+      <div class=" col-lg-3 col-md-4 col-6">
+        <div class="card position-relative" style="width: 100%;">
+          <img src="image/image.png" class="card-img-top" alt="...">
+          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark">sale
+          </span>        
+          <!-- <span class="position absolute top-0 end-0 badge rounded-pill bg-dark">sale</span> -->
+          <div class="card-body text-center">
+            <h5 class="card-title">Special Item</h5>
+            <i class="fa-solid fa-star text-warning"></i> <i class="fa-solid fa-star text-warning"></i> <i
+              class="fa-solid fa-star text-warning"></i> <i class="fa-solid fa-star text-warning"></i>
+            <p class="card-text"><span class="text-decoration-line-through">$20.00</span> $18.00</p>
+            <a href="#" class="btn btn-secondary ">Add to cart</option></a>
+          </div>
+        </div>
+      </div>
+      <div class=" col-lg-3 col-md-4 col-6">
+        <div class="card" style="width: 100%;">
+          <img src="image/image.png" class="card-img-top" alt="...">
+          <div class="card-body text-center">
+            <h5 class="card-title">Sale item</h5>
+            <p class="card-text"><span class="text-decoration-line-through">$50.00</span> $25.00</p>
+            <a href="#" class="btn btn-secondary">Add to cart</option></a>
+          </div>
+        </div>
+      </div>
+      <div class=" col-lg-3 col-md-4 col-6">
+        <div class="card" style="width: 100%;">
+          <img src="image/image.png" class="card-img-top" alt="...">
+          <div class="card-body text-center">
+            <h5 class="card-title">Popular item</h5>
+            <i class="fa-solid fa-star text-warning"></i> <i class="fa-solid fa-star text-warning"></i> <i
+              class="fa-solid fa-star text-warning"></i> <i class="fa-solid fa-star text-warning"></i>
+            <p class="card-text"> $40.00</p>
+            <a href="#" class="btn btn-secondary">Add to cart</option></a>
+          </div>
+        </div>
+      </div>
+      <div class=" col-lg-3 col-md-4 col-6">
+        <div class="card" style="width: 100%;">
+          <img src="image/image.png" class="card-img-top" alt="...">
+          <div class="card-body text-center">
+            <h5 class="card-title">Sale item</h5>
+            <p class="card-text "><span class="text-decoration-line-through">$50.00</span> $25.00</p>
+            <a href="#" class="btn btn-secondary">Add to cart</option></a>
+          </div>
+        </div>
+      </div>
+      <div class=" col-lg-3 col-md-4 col-6">
+        <div class="card" style="width: 100%;">
+          <img src="image/image.png" class="card-img-top" alt="...">
+          <div class="card-body text-center">
+            <h5 class="card-title">Fancy Product</h5>
+            <p class="card-text">$120.00-$280.00</p>
+            <a href="#" class="btn btn-secondary">view option</option></a>
+          </div>
+        </div>
+      </div>
+      <div class=" col-lg-3 col-md-4 col-6">
+        <div class="card" style="width: 100%;">
+          <img src="image/image.png" class="card-img-top" alt="...">
+          <div class="card-body text-center">
+            <h5 class="card-title">Special item</h5>
+            <i class="fa-solid fa-star text-warning"></i> <i class="fa-solid fa-star text-warning"></i> <i
+              class="fa-solid fa-star text-warning"></i> <i class="fa-solid fa-star text-warning"></i>
+            <p class="card-text"><span class="text-decoration-line-through">20.00</span> $18.00</p>
+            <a href="#" class="btn btn-secondary">Add to cart</option></a>
+          </div>
+        </div>
+      </div>
+      <div class=" col-lg-3 col-md-4 col-6">
+        <div class="card" style="width: 100%;">
+          <img src="image/image.png" class="card-img-top" alt="...">
+          <div class="card-body text-center">
+            <h5 class="card-title ">Popular item</h5>
+            <i class="fa-solid fa-star text-warning"></i> <i class="fa-solid fa-star text-warning"></i> <i
+              class="fa-solid fa-star text-warning"></i> <i class="fa-solid fa-star text-warning"></i>
+            <p class="card-text "> $40.00</p>
+            <a href="#" class="btn btn-secondary">Add to cart</option></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+  <!-- card section end -->
+  <!-- footer start -->
+  <div class="container-fluid bg-dark p-5 mt-4">
+    <p class="text-secondary fw-bold text-center">copyright@ your website 2023</p>
+  </div>
+
+  <!-- footer end -->
+
+</body>
+
+</html>

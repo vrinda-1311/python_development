@@ -1,0 +1,230 @@
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+.nav{
+    margin-right: 220px;   
+}
+.grid-item>img{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+.grid-container{
+    width: 100%;
+    height: 820px;
+    background-color:#171f45;
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    grid-template-rows: 50px 373px 350px;
+    gap: 20px;
+    padding: 20px;
+    box-shadow: 2px 2px black;
+}
+.grid-item{
+   background-color:#101635;
+   border-radius: 20px;
+}
+.grid-item:nth-child(1){
+    grid-column: 1/4;
+    color: white;
+    text-align: center;
+    padding: 1px;
+}
+.sup-1{
+    border-radius: 50%;
+    border: 1px solid black;
+    background-color: red;
+    padding: 3px;
+    text-align: center;
+}
+.child-1{
+    color: white;
+    border-top: 2px solid black;
+    margin-top: 0;
+    margin-bottom: 0;
+    height: 40px;
+    padding: 10px;
+    border-radius: 5px;
+  
+}
+.child-2{
+    background-color: skyblue;
+    height: 40px;
+    border: 1px solid black;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding: 10px;
+    text-align: center;
+    border-radius: 5px;
+}
+.main-1{
+    margin-left:290px;
+    border: 1px solid black;
+    width: 60px;
+    background-color: gray;
+    border-radius: 8px;
+    padding: 2px;
+}
+.main-2{
+    margin-left:310px;
+    border: 1px solid black;
+    width: 60px;
+    background-color: gray;
+    border-radius: 8px;
+    padding: 2px;
+}
+h3{
+    color: white;
+    text-align: center;
+}
+.circle{
+    width: 200px;
+    height: 200px;
+     border-radius: 50%;
+    background-color: skyblue;
+    border: 1px solid black;
+    margin-left: auto;
+    margin-right: auto;
+}
+.child-circle{
+    width: 100px;
+    height: 100px;
+     border-radius: 50%;
+    background-color: #171f45;
+    border: 1px solid black;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 40px;
+    text-align:center;
+    color: white;
+    font-size: x-large;
+    padding: 10px;
+}
+.grid-item:nth-child(3){
+    height: 450px;
+}
+.image{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 2px solid black;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+}
+.image>img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+.grid-item:nth-child(6){
+    background-color:#ea3e58;
+    height: 280px;
+    margin-top:70px;
+}
+.weather{
+    color: white;
+    font-size: medium;
+    margin-left: 40px;
+}
+.super{
+    color: white;
+    font-size:xx-large;
+    margin-left: 40px;
+    font-weight: 100px;
+    font-size: 40px;
+   margin-top: 0;
+
+}
+.wth{
+    height: 40px;
+    background-color: red;
+    margin-top: 0;
+    padding: 10px;
+}
+.email{
+    width: 80%;
+    height: 30px;
+    background-color:gray;
+    margin-left: 30px; 
+    color: white;
+    padding: 8px;  
+}
+.subscribe{
+     width: 65%;
+    height: 40px;
+    background-color:skyblue;
+    margin-left: 50px; 
+    text-align: center;
+    padding: 5px;
+    color: white;
+}
+.grid-item:nth-child(4){
+    height: 300px;
+    padding: 30px;
+}
+.grid-item:nth-child(7){
+    height: 300px;
+    margin-top:0;
+    margin-bottom: 50px;
+}
+.signin{
+     width: 65%;
+    height: 40px;
+    background-color: red;
+    margin-left: 50px; 
+    text-align: center;
+    padding: 5px;
+    color: white;   
+}
+h5{
+    color: gray;
+    text-align: center;
+}
+.signinn{
+    width: 95%;
+    height: 40px;
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+.para{
+    color: white;
+    text-align:center;
+}
+.icon{
+   display: flex;
+}
+.number-1{
+    width: 33.33%;
+    height: 40px;
+    border-top: 4px solid yellow;
+    border-right: 2px solid black;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    margin-top: 30px;
+}
+.number-2{
+    width: 33.33%;
+    height: 40px;
+    border-top: 4px solid blue;
+    border-right: 2px solid black;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    margin-top: 30px;
+}
+.number-3{
+    width: 33.33%;
+    height: 40px;
+    border-top: 4px solid red;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    margin-top: 30px;
+}

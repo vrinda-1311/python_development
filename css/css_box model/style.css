@@ -1,0 +1,17 @@
+
+.header{
+    width: 200px;
+    height: 200px;
+    background-color: blueviolet;
+    border: 2px solid black;
+    margin-left: 250px;
+    padding: 20px;
+}
+.box2{
+    width: 200px;
+    height: 200px;
+    background-color: blueviolet;
+    border: 2px solid black;
+    margin-right: 300px;
+    padding: 20px;
+}

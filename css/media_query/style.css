@@ -1,0 +1,20 @@
+body{
+    background-color: brown;
+    color: aquamarine;
+}
+.mobile-app{
+    display: none;
+
+}
+@media(max-width:500px){
+    body{
+        background-color: bisque;
+        color: black;
+    }
+    .desk-top{
+        display: none;
+    }
+    .mobile-app{
+        display: block;
+    }
+}

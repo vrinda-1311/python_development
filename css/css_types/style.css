@@ -1,0 +1,39 @@
+
+/*
+select{
+      property:value;
+      property:value;
+}      
+
+*/
+
+/*basic selector*/
+
+/* tagname|classname|id{
+   property:value;
+   property:value; 
+*/
+
+h1{
+    color: yellowgreen;
+}
+.danger{
+    color: red;
+}
+#head{
+    color: blue;
+}
+#second-head{
+    color: blueviolet;
+}
+
+
+.text-success{
+    color: green;
+}
+.text-warning{
+    color: mediumturquoise;
+}
+.text-danger{
+    color: red;
+}

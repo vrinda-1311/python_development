@@ -1,0 +1,21 @@
+ .borders{
+    /* border-width,border-style,border-color */
+    /* unit=>px pixel */
+    border-width: 2px;
+    border-style: solid;
+    border-color: black;
+    border-radius: 10px;
+}
+.border-success{
+    border: 2px solid green;
+    border-radius: 10px;
+}
+.border-danger{
+    border: 2px solid red;
+    border-radius: 10px;
+}
+.text-success{
+    color: green;
+    border-radius: 10px;
+    /* border-radius:50% =>  perfect circle*/
+}

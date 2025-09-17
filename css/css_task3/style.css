@@ -1,0 +1,42 @@
+.row{
+    width: 90%;
+    height: 100px;
+    background-color: black;
+    border: 2px solid black;
+    padding: 10px;
+    display: flex;
+    justify-content:space-evenly;
+    justify-content: center;
+    align-items: flex-start;
+}
+.box{
+    width: 10%;
+    height: 70px;
+    border: 1px solid black;
+    background-color: aqua;
+}
+h1{
+    text-align: center;
+    color: white;
+}
+.box-1{ background-color:slategrey;}
+.box-2{background-color: rgb(125, 208, 125);}
+.box-3{ background-color: rgb(97, 188, 97);}
+.box-4{background-color: lightgreen;}
+.box-5{background-color: green;}
+.box-6{background-color:orangered ;}
+.box-7{background-color:lightcoral ;}
+.box-8{background-color:palevioletred ;}
+.box-9{background-color:violet ;}
+.box-10{background-color:darkmagenta;}
+.box-11{background-color:darkorchid;}
+.box-12{background-color:gray ;}
+.box-13{background-color: skyblue;}
+.box-14{background-color:yellowgreen ;}
+.box-15{background-color: orange;}
+.box-16{background-color:red ;}
+.box-17{background-color:brown ;}
+.box-18{background-color: seagreen;}
+.b0x-19{background-color:purple ;}
+.box-20{background-color:palevioletred ;}
+.box-21{background-color:purple ;}

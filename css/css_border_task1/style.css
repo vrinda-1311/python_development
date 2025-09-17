@@ -1,0 +1,15 @@
+.border-success{
+    border: 2px solid green;
+    background-color: blue;
+    color: white;
+}
+.border-primary{
+    border: 2px solid blue;
+    background-color: green;
+    color: blue;
+}
+.border-secondary{
+    border: 2px solid white;
+    background-color: black;
+    color: white;
+}
